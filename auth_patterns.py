@@ -14,4 +14,4 @@ def create_auth_headers(api_key, auth_type):
     if auth_type == "bearer":
         return {"Authorization": f"Bearer {api_key}"}
     elif auth_type == "api-key":
-        return{f"X-API-Key": f"{api_key}"}
+        return{f"X-API-Key": api_key"}
